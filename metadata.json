@@ -1,0 +1,6 @@
+{
+  "name": "Demon Challenger",
+  "description": "An intense, dark-fantasy memory patterns trainer with epic grid challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
